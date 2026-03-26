@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources | Vacation Valet | Pawleys Island Local Guide</title>
+  <meta name="description"
+    content="Your insider guide to Pawleys Island golf courses, local restaurants, and trip tips. Hand-picked by the Vacation Valet team." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='28' font-size='28'>⛳</text></svg>" />
+</head>
+
+<body>
+
+  <main class="page-shell" id="resources-page">
+
+    <!-- ===================== PAGE HERO ===================== -->
+    <section class="res-hero">
+      <div class="res-hero__bg">
+        <img src="assets/hero-golf-sunrise.png" alt="Pawleys Island Causeway at golden hour" />
+      </div>
+      <div class="ag-container res-hero__inner">
+        <span class="res-hero__tag">Local Guide &amp; Partners</span>
+        <h1 class="res-hero__title">Your Lowcountry <em>Playbook.</em></h1>
+        <p class="res-hero__subtitle">
+          Courses we trust, restaurants we love, and tips from people who actually live here.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== FILTER PILLS ===================== -->
+    <section class="res-filters">
+      <div class="ag-container">
+        <div class="res-pills" id="resPills">
+          <button class="res-pill active" data-filter="golf">Golf Courses</button>
+          <button class="res-pill" data-filter="food">Food Partners</button>
+          <button class="res-pill" data-filter="tips">Local Tips</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GOLF COURSES ===================== -->
+    <section class="res-section" id="res-golf" data-category="golf">
+      <div class="ag-container">
+
+        <!-- Under 5 Min -->
+        <div class="res-group reveal">
+          <div class="res-group__header">
+            <h2 class="res-group__title">Under 5 Minutes from Litchfield</h2>
+            <span class="res-group__subtitle">Right down the road</span>
+          </div>
+          <div class="res-grid">
+
+            <article class="res-card reveal" id="rc-litchfield">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Litchfield+CC" alt="Litchfield Country Club" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Litchfield Country Club</h3>
+                <p class="res-card__desc">Classic Lowcountry layout weaving through ancient oaks and saltwater marshes.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-willbrook">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Willbrook" alt="Willbrook Plantation" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Willbrook Plantation</h3>
+                <p class="res-card__desc">Dan Maples design winding through a former rice plantation with wildlife everywhere.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- 5-15 Min -->
+        <div class="res-group reveal">
+          <div class="res-group__header">
+            <h2 class="res-group__title">5 to 15 Minutes</h2>
+            <span class="res-group__subtitle">A short drive south or north</span>
+          </div>
+          <div class="res-grid">
+
+            <article class="res-card reveal" id="rc-caledonia">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Caledonia" alt="Caledonia Golf & Fish Club" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Caledonia Golf &amp; Fish Club</h3>
+                <p class="res-card__desc">Consistently rated one of the best public courses in the country. The avenue of oaks alone is worth the trip.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-pawleys-pl">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Pawleys+Plantation" alt="Pawleys Plantation" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Pawleys Plantation</h3>
+                <p class="res-card__desc">Jack Nicklaus Signature course with dramatic marsh views on almost every hole.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-heritage">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Heritage+Club" alt="Heritage Club" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Heritage Club</h3>
+                <p class="res-card__desc">A hidden gem tucked away off 17. Great value, well-maintained, and rarely crowded.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- 15-30 Min -->
+        <div class="res-group reveal">
+          <div class="res-group__header">
+            <h2 class="res-group__title">15 to 30 Minutes</h2>
+            <span class="res-group__subtitle">Worth the drive</span>
+          </div>
+          <div class="res-grid">
+
+            <article class="res-card reveal" id="rc-tpc">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=TPC+Myrtle+Beach" alt="TPC Myrtle Beach" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">TPC Myrtle Beach</h3>
+                <p class="res-card__desc">Tour-caliber course designed by Tom Fazio. One of the top-rated tracks on the Grand Strand.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-dunes">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/1a9e8f?text=Dunes+Golf" alt="Dunes Golf & Beach Club" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Dunes Golf &amp; Beach Club</h3>
+                <p class="res-card__desc">Legendary Robert Trent Jones course. "Waterloo" (hole 13) is one of the most famous par 5s in the Southeast.</p>
+                <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== FOOD PARTNERS ===================== -->
+    <section class="res-section" id="res-food" data-category="food" style="display:none;">
+      <div class="ag-container">
+
+        <div class="res-group reveal">
+          <div class="res-group__header">
+            <h2 class="res-group__title">Where We Eat</h2>
+            <span class="res-group__subtitle">Local spots your rental neighbors would recommend</span>
+          </div>
+          <div class="res-grid">
+
+            <article class="res-card reveal" id="rc-franks">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/e8dcc8?text=Frank's" alt="Frank's Restaurant" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Frank's Restaurant &amp; Bar</h3>
+                <p class="res-card__desc">Upscale Lowcountry dining in a cozy cottage. The crab cakes are the real deal.</p>
+                <div class="res-card__actions">
+                  <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="packages.html" class="res-card__valet-btn">Order via Valet</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-rustic">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/e8dcc8?text=Rustic+Table" alt="Rustic Table" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Rustic Table</h3>
+                <p class="res-card__desc">Farm-to-table with a rotating seasonal menu. Great wine list, relaxed atmosphere.</p>
+                <div class="res-card__actions">
+                  <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="packages.html" class="res-card__valet-btn">Order via Valet</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-habaneros">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/e8dcc8?text=Habaneros" alt="Habaneros" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Habaneros</h3>
+                <p class="res-card__desc">Best Mexican food on the Waccamaw Neck. Quick, affordable, and always hits after a round.</p>
+                <div class="res-card__actions">
+                  <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="packages.html" class="res-card__valet-btn">Order via Valet</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="res-card reveal" id="rc-landolfi">
+              <div class="res-card__img">
+                <img src="https://placehold.co/600x360/1e2a3a/e8dcc8?text=Landolfi's" alt="Landolfi's" />
+                <span class="res-card__badge">Valet Approved</span>
+              </div>
+              <div class="res-card__body">
+                <h3 class="res-card__name">Landolfi's Italian Bakery</h3>
+                <p class="res-card__desc">Grab breakfast pastries and espresso before your morning round. The cannoli is unbeatable.</p>
+                <div class="res-card__actions">
+                  <a href="#" class="res-card__cta" target="_blank" rel="noopener">Visit Website
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="packages.html" class="res-card__valet-btn">Order via Valet</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== LOCAL TIPS ===================== -->
+    <section class="res-section" id="res-tips" data-category="tips" style="display:none;">
+      <div class="ag-container">
+
+        <div class="res-group reveal">
+          <div class="res-group__header">
+            <h2 class="res-group__title">Insider Tips</h2>
+            <span class="res-group__subtitle">Stuff the travel blogs don't tell you</span>
+          </div>
+
+          <div class="res-tips-grid">
+
+            <div class="res-tip reveal" id="tip-tee-times">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <h3 class="res-tip__title">Book Tee Times Early</h3>
+              <p class="res-tip__text">Caledonia and TPC fill up weeks in advance during spring and fall. Book before you book the house.</p>
+            </div>
+
+            <div class="res-tip reveal" id="tip-afternoon">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+              </div>
+              <h3 class="res-tip__title">Afternoon Rates Save Big</h3>
+              <p class="res-tip__text">Most courses drop prices after 1 PM. Play late, save money, and avoid the hottest part of the day in summer.</p>
+            </div>
+
+            <div class="res-tip reveal" id="tip-causeway">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3 class="res-tip__title">Skip the Weekend Causeway</h3>
+              <p class="res-tip__text">The Pawleys Island Causeway backs up on Saturday mornings during peak season. Plan your tee time around it.</p>
+            </div>
+
+            <div class="res-tip reveal" id="tip-sunscreen">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3 class="res-tip__title">SPF is Not Optional</h3>
+              <p class="res-tip__text">You're closer to the equator than you think. Reapply at the turn. We include reef-safe sunscreen in every package.</p>
+            </div>
+
+            <div class="res-tip reveal" id="tip-marsh">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <h3 class="res-tip__title">Sunset on the Marsh Side</h3>
+              <p class="res-tip__text">Head to the creek dock behind your rental for sunset. It's better than the beach side and nobody's there.</p>
+            </div>
+
+            <div class="res-tip reveal" id="tip-groceries">
+              <div class="res-tip__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              </div>
+              <h3 class="res-tip__title">Grocery Pro Tip</h3>
+              <p class="res-tip__text">Publix on 17 is the closest full grocery store. Go before 9 AM to avoid the checkout lines. Or let us stock it for you.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== BOTTOM CTA ===================== -->
+    <section class="invitation" id="res-cta">
+      <div class="invitation__texture" aria-hidden="true"></div>
+      <div class="ag-container invitation__inner">
+        <div class="invitation__monogram reveal" aria-hidden="true">VV</div>
+        <h2 class="invitation__title reveal">Ready to Play?</h2>
+        <p class="invitation__text reveal">
+          Pick your courses, pick your package, and we'll handle everything else.
+        </p>
+        <div class="invitation__actions reveal">
+          <a href="packages.html" class="ag-button" id="res-cta-btn">
+            View Packages
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+          <span class="invitation__note">Reservations typically confirmed within 2&nbsp;hours</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared components -->
+  <script src="components/navbar.js" defer></script>
+  <script src="components/footer.js" defer></script>
+  <script src="components/scroll-reveal.js" defer></script>
+
+  <!-- Filter logic -->
+  <script>
+    (function () {
+      const pills = document.querySelectorAll('.res-pill');
+      const sections = document.querySelectorAll('.res-section');
+
+      pills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          const filter = pill.dataset.filter;
+
+          pills.forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
+
+          sections.forEach(sec => {
+            sec.style.display = sec.dataset.category === filter ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
